@@ -88,7 +88,6 @@ def update_course(course_id: int, updated: Course):
 
         if course["id"] == course_id:
 
-            # Kiểm tra code trùng với khóa học khác
             for c in courses:
                 if (
                     c["id"] != course_id
